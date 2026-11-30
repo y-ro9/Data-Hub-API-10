@@ -61,9 +61,9 @@ A robust, scalable backend API built as part of **Sprint 10 (Track B - Fullstack
 ## 📡 API Endpoints Reference
 ```
 Method	Endpoint	   Description	                              Payload Required
-POST	/posts	            Create a new blog post	                  {"title": "...", "content": "...", "authorId": "..."}
+POST	/posts	            Create a new blog post	                 {"title": "...", "content": "...", "authorId": "..."}
 GET	/posts	            Fetch all posts (with author hydrated)	None
-GET	/posts/:id	    Fetch a specific post	                 None
+GET	/posts/:id	    Fetch a specific post	                None
 GET	/posts/top/recent   Fetch Top 3 most recent posts	        None
 DELETE	/posts/:id	    Delete a post	                        None
 ```
