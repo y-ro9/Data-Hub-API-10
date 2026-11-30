@@ -64,7 +64,7 @@ Method	Endpoint	   Description	Payload Required
 POST	/posts	            Create a new blog post	{"title": "...", "content": "...", "authorId": "..."}
 GET	/posts	            Fetch all posts (with author hydrated)	None
 GET	/posts/:id	    Fetch a specific post	None
-GET	/posts/top/recent	Fetch Top 3 most recent posts	None
+GET	/posts/top/recent   Fetch Top 3 most recent posts	None
 DELETE	/posts/:id	    Delete a post	None
 ```
 
