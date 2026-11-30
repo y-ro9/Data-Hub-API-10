@@ -7,6 +7,14 @@ connectDB();
 
 app.use(express.json());
 
+// Root route for health check
+app.get('/', (req, res) => {
+  res.json({ 
+    status: "Success",
+    message: "Data Hub API is live! Please visit /posts to see the data." 
+  });
+});
+
 // Routes import karo (aage banayenge)
 const postRoutes = require('./routes/posts');
 app.use('/posts', postRoutes);
