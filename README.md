@@ -70,6 +70,6 @@ DELETE	/posts/:id	    Delete a post	                        None
 
 ## 🌐 Live Deployment
 
-The API is deployed and live at: [YOUR_RENDER_URL_HERE]
+The API is deployed and live at: [https://data-hub-api-10.onrender.com/](https://data-hub-api-10.onrender.com/)
 
 ---
